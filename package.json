@@ -1,0 +1,11 @@
+{
+  "name": "pcall",
+  "version": "0.1.0",
+  "main": "index.js",
+  "author": "rcr21",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node index.test.js"
+  }
+}
